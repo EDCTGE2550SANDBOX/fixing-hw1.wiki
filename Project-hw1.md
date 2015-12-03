@@ -8,5 +8,3 @@ This is the lecturer. I am testing if this tool is collaborative that students c
 
 
 ![](http://2.bp.blogspot.com/-NJTDTa6UZf4/U3Bu-B5XrbI/AAAAAAAAOf8/yVCeh-yMr-k/s1600/google-logo-874x288.png)
-
-this is tester 2 and i would like to see if i can modify.
